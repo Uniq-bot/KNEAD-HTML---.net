@@ -1,11 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KNEAD - Quizes</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nepali Spices & Techniques Quiz - knead. Culinary LMS</title>
+  <link rel="stylesheet" href="index.css" />
 </head>
-<body>
+<body class="quiz-page-body">
+
+  <!-- Top Minimal Header -->
+  <div class="quiz-top-bar">
+    <a href="detail.html" class="quiz-back-btn" title="Back to tutorial">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M19 12H5M12 19l-7-7 7-7"/>
+      </svg>
+    </a>
+    <a href="Home.html" class="logo" style="gap: 8px;">
+      <div class="logo-icon" style="width: 32px; height: 32px; font-size: 16px;">k.</div>
+      <span class="logo-text">
+        <h4 style="font-size: 18px;">knead.</h4>
+      </span>
+    </a>
+    <div></div>
+  </div>
+
+  <!-- Quiz Main Container -->
+  <main class="quiz-main-container">
     
+    <!-- Quiz Header Info & Progress -->
+    <div class="quiz-header-info">
+      <div class="quiz-header-title-row">
+        <div>
+          <h2>Nepali Spices & Techniques</h2>
+          <div class="quiz-question-step">QUESTION 3 OF 10</div>
+        </div>
+        <div class="quiz-timer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          04:59
+        </div>
+      </div>
+
+      <div class="quiz-top-progress">
+        <div class="quiz-top-progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Quiz Outer Box -->
+    <div class="quiz-card-wrapper">
+      <div class="quiz-card-inner">
+        
+        <h3 class="quiz-question-text">
+          Which spice mix is considered the foundation of many traditional Nepali meat curries, known for its warming properties?
+        </h3>
+
+        <!-- Options Grid -->
+        <div class="quiz-options-list">
+          
+          <!-- Option 1 -->
+          <div class="quiz-option-card">
+            <div class="quiz-radio"></div>
+            <div class="quiz-option-content">
+              <h5>Garam Masala</h5>
+              <p>A generic blend used across South Asia, primarily cumin, coriander, and cardamom.</p>
+            </div>
+          </div>
+
+          <!-- Option 2 (Selected) -->
+          <div class="quiz-option-card selected">
+            <div class="quiz-radio">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="quiz-option-content">
+              <h5>Bara Masala</h5>
+              <p>A specific robust blend often featuring jimbu, timur (Sichuan pepper), and dried red chillies, essential for hearty dishes.</p>
+            </div>
+          </div>
+
+          <!-- Option 3 -->
+          <div class="quiz-option-card">
+            <div class="quiz-radio"></div>
+            <div class="quiz-option-content">
+              <h5>Panch Phoron</h5>
+              <p>A whole spice blend of five seeds, more common in Bengali cuisine but occasionally used in border regions.</p>
+            </div>
+          </div>
+
+          <!-- Option 4 -->
+          <div class="quiz-option-card">
+            <div class="quiz-radio"></div>
+            <div class="quiz-option-content">
+              <h5>Chaat Masala</h5>
+              <p>A tart, sulfurous blend primarily used as a finishing spice for snacks and street food.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Footer Actions -->
+        <div class="quiz-footer-actions">
+          <button class="btn-action-outline" style="padding: 10px 24px;" onclick="alert('Previous Question')">
+            ← Previous
+          </button>
+          
+          <button class="btn-dark" style="padding: 12px 28px; border-radius: var(--radius-pill);" onclick="alert('Proceeding to Question 4!')">
+            Next Question →
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Bottom Bar with Dot Indicators -->
+  <div class="quiz-bottom-bar">
+    <div class="quiz-nav-dots">
+      <div class="dot completed"></div>
+      <div class="dot completed"></div>
+      <div class="dot current"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+    </div>
+
+    <button class="btn-action-outline" style="border: none; background: transparent; font-size: 13px; font-weight: 700;" onclick="if(confirm('Are you sure you want to submit the quiz early?')) window.location.href='userDashboard.html';">
+      Submit Quiz Early
+    </button>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

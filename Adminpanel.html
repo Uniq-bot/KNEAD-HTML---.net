@@ -1,11 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KNEAD - Admin panel</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Portal - knead. Culinary LMS</title>
+  <link rel="stylesheet" href="index.css" />
 </head>
-<body>
+<body style="background-color: #FFFFFF;">
+
+  <!-- Site Navigation Header -->
+  <header class="site-header"></header>
+
+  <div class="dashboard-layout">
     
+    <!-- Sidebar Navigation -->
+    <aside class="dashboard-sidebar">
+      <div class="user-profile-badge">
+        <div class="user-avatar" style="background-color: var(--primary-orange);">AD</div>
+        <div class="user-info">
+          <h5>Admin Control</h5>
+          <p>LMS Manager</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="#" class="menu-item active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          </svg>
+          Overview
+        </a>
+        <a href="#" class="menu-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          Courses & Tutorials
+        </a>
+        <a href="#" class="menu-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+          </svg>
+          Users Management
+        </a>
+        <a href="#" class="menu-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+          </svg>
+          Analytics
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Admin Main Content -->
+    <main class="dashboard-main">
+      
+      <div class="welcome-header">
+        <h1>Admin Control Dashboard</h1>
+        <p>Manage platform content, review quiz results, and moderate community discussions.</p>
+      </div>
+
+      <div class="dashboard-stats-grid">
+        <div class="dashboard-stat-card">
+          <div class="stat-card-top">Total Learners</div>
+          <div class="stat-card-value">10,482</div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="stat-card-top">Active Courses</div>
+          <div class="stat-card-value">42</div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="stat-card-top">Quiz Submissions</div>
+          <div class="stat-card-value">1,890</div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="stat-card-top">Forum Threads</div>
+          <div class="stat-card-value">314</div>
+        </div>
+      </div>
+
+      <div class="continue-learning-section">
+        <h3>Recent Course Content</h3>
+        <div class="ingredients-box" style="background: #FFFFFF; border-radius: 16px;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left;">
+            <thead>
+              <tr style="border-bottom: 2px solid var(--border-light); font-size: 13px; color: var(--text-muted);">
+                <th style="padding: 12px 0;">TITLE</th>
+                <th>CUISINE</th>
+                <th>ENROLLED</th>
+                <th>STATUS</th>
+                <th>ACTION</th>
+              </tr>
+            </thead>
+            <tbody style="font-size: 14px;">
+              <tr style="border-bottom: 1px solid var(--border-light);">
+                <td style="padding: 16px 0; font-weight: 700;">Traditional Momos Masterclass</td>
+                <td>Nepali / Himalayan</td>
+                <td>2,040 learners</td>
+                <td><span class="badge-tag green">Published</span></td>
+                <td><button class="btn-action-outline">Edit</button></td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-light);">
+                <td style="padding: 16px 0; font-weight: 700;">Mastering Emulsions: Hollandaise</td>
+                <td>French</td>
+                <td>1,820 learners</td>
+                <td><span class="badge-tag green">Published</span></td>
+                <td><button class="btn-action-outline">Edit</button></td>
+              </tr>
+              <tr>
+                <td style="padding: 16px 0; font-weight: 700;">Sourdough Starter Hydration</td>
+                <td>Baking</td>
+                <td>1,150 learners</td>
+                <td><span class="badge-tag orange">Draft</span></td>
+                <td><button class="btn-action-outline">Edit</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
